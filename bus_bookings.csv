@@ -1,0 +1,7 @@
+﻿booking_id,user_id,route,travel_date,booking_time,seat_type,price,cogs,payment_type,cancelled
+1001,U12,Kochi-Trivandrum,2026-01-05,08:10,Window,850,600,Online,No
+1002,U15,Kochi-Trivandrum,2026-01-05,09:30,Normal,750,600,COD,No
+1003,U18,Kochi-Calicut,2026-01-05,11:20,Window,900,650,Online,Yes
+1004,U12,Kochi-Trivandrum,2026-01-06,14:00,Normal,700,600,Online,No
+1005,U22,Kochi-Calicut,2026-01-06,18:10,Window,950,650,Online,No
+1006,U15,Kochi-Trivandrum,2026-01-06,21:30,Normal,720,600,COD,Yes
